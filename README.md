@@ -9,13 +9,13 @@
 ### Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg?v=a232f52274ef" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg?v=a232f52274ef" />
-  <img alt="Animated snake eating my GitHub contributions" src="./assets/snake-light.svg?v=a232f52274ef" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg?v=5327c0ab5006" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg?v=5327c0ab5006" />
+  <img alt="Animated snake eating my GitHub contributions" src="./assets/snake-light.svg?v=5327c0ab5006" width="100%" />
 </picture>
 
 <!-- activity-stats:start -->
-<p align="center"><b>79</b> contributions · <b>24</b> active days · <b>6 days</b> best streak<br/><sub>Last 12 weeks · Updated 05 Dec 2026, 05:34 AEDT</sub></p>
+<p align="center"><b>83</b> contributions · <b>25</b> active days · <b>6 days</b> best streak<br/><sub>Last 12 weeks · Updated 05 Dec 2026, 12:21 AEDT</sub></p>
 <!-- activity-stats:end -->
 
 <!-- Social logos match the public site. Contribution activity refreshes daily from the public GitHub calendar. -->
