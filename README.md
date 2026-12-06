@@ -1,4 +1,4 @@
-# hey, i'm ben.
+# i'm ben.
 
 > “Outwork your excuses.”
 
