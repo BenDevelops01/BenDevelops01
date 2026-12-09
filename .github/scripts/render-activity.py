@@ -1,6 +1,7 @@
 """Render a GitHub contribution calendar as a native animated SVG.
 
-Only public calendar data is used. No credentials, JavaScript, or GIFs are needed.
+The publicly visible calendar can include anonymized private activity and repository
+creation. It is not a commit-only calendar. No credentials are needed.
 """
 
 from datetime import date, datetime, timedelta
@@ -226,8 +227,8 @@ def main():
         display_time = updated_time.strftime('%d %b %Y, %H:%M %Z')
         block = ('<!-- activity-stats:start -->\n'
                  '<p align="center"><b>{contributions}</b> contributions · '
-                 '<b>{active_days}</b> active days · <b>{best_streak} days</b> best streak'
-                 '<br/><sub>Last 12 weeks · Updated {updated}</sub></p>\n<!-- activity-stats:end -->').format(**summary, updated=display_time)
+                 '<b>{active_days}</b> days with activity'
+                 '<br/><sub>Last 12 weeks · Includes private activity and repository creation<br/>Updated {updated}</sub></p>\n<!-- activity-stats:end -->').format(**summary, updated=display_time)
         updated, changed = re.subn(r'<!-- activity-stats:start -->.*?<!-- activity-stats:end -->', lambda match: block, readme.read_text(), flags=re.S)
         if changed != 1:
             raise ValueError('Expected exactly one stats block; refusing to rewrite README')

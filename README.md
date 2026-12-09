@@ -6,17 +6,17 @@
   <a href="https://x.com/bennybuild5" title="@bennybuild5 on X"><img src="./assets/social-x.svg" alt="X — @bennybuild5" height="64" /></a><a href="https://buymeacoffee.com/bendevelops" title="Buy me a coffee"><img src="./assets/social-coffee.svg" alt="Buy me a coffee" height="64" /></a>
 </p>
 
-### Contributions
+### GitHub activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg?v=3160b01a8bb4" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg?v=3160b01a8bb4" />
-  <img alt="Animated snake eating my GitHub contributions" src="./assets/snake-light.svg?v=3160b01a8bb4" width="100%" />
+  <img alt="Animated snake showing my GitHub activity, including private activity and repository creation" src="./assets/snake-light.svg?v=3160b01a8bb4" width="100%" />
 </picture>
 
 <!-- activity-stats:start -->
-<p align="center"><b>87</b> contributions · <b>28</b> active days · <b>8 days</b> best streak<br/><sub>Last 12 weeks · Updated 10 Dec 2026, 02:27 AEDT</sub></p>
+<p align="center"><b>87</b> contributions · <b>28</b> days with activity<br/><sub>Last 12 weeks · Includes private activity and repository creation<br/>Updated 10 Dec 2026, 02:27 AEDT</sub></p>
 <!-- activity-stats:end -->
 
-<!-- Social logos match the public site. Contribution activity refreshes daily from the public GitHub calendar. -->
+<!-- Social logos match the public site. Activity refreshes from the GitHub contribution calendar. It includes private activity and repository creation; it does not represent a daily commit streak. -->
 
