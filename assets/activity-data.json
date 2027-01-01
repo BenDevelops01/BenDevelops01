@@ -5,7 +5,7 @@
   "active_days": 37,
   "best_streak": 12,
   "from": "2026-10-11",
-  "through": "2026-12-31",
+  "through": "2027-01-01",
   "days": [
     {
       "x": 0,
@@ -580,14 +580,21 @@
       "date": "2026-12-31",
       "level": 0,
       "count": 0
+    },
+    {
+      "x": 11,
+      "y": 5,
+      "date": "2027-01-01",
+      "level": 0,
+      "count": 0
     }
   ],
   "snake_sha256": {
-    "snake-dark.svg": "89bd771a78ff074aaeaeec5dec6c0b951e7c6e57d380ed27ca7be0f605b49c2b",
-    "snake-light.svg": "ba84a099bf326816160e6bccd89fbb84cb55cef990c49b19f313d778f9d817a5"
+    "snake-dark.svg": "128e80c986f24602268d1caa7eb770403977f887c622928550d310e76057afaa",
+    "snake-light.svg": "bc137d6259c79e155dbae6cd630c5e4fde3a9101ed1c574110b0b3abe9b4cd9c"
   },
-  "snapshot_hash": "53468349b09f66c3d2ce0b9971dbb478087aee31f4c121a12934da8f140a249e",
+  "snapshot_hash": "d4d01415eff00ddf8dab0a9652606b3fcf47c3c15db8e8312c1a2cb308eff3a6",
   "as_of_local_date": "2027-01-01",
-  "updated_at": "2027-01-01T01:23:14+11:00",
-  "cache_version": "739540f5eaff"
+  "updated_at": "2027-01-01T12:52:22+11:00",
+  "cache_version": "d23f205f2fc1"
 }

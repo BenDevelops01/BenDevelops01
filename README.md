@@ -9,13 +9,13 @@
 ### GitHub activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg?v=739540f5eaff" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg?v=739540f5eaff" />
-  <img alt="Animated snake showing my GitHub activity, including private activity and repository creation" src="./assets/snake-light.svg?v=739540f5eaff" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg?v=d23f205f2fc1" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg?v=d23f205f2fc1" />
+  <img alt="Animated snake showing my GitHub activity, including private activity and repository creation" src="./assets/snake-light.svg?v=d23f205f2fc1" width="100%" />
 </picture>
 
 <!-- activity-stats:start -->
-<p align="center"><b>119</b> contributions · <b>37</b> days with activity<br/><sub>Last 12 weeks · Includes private activity and repository creation<br/>Updated 01 Jan 2027, 01:23 AEDT</sub></p>
+<p align="center"><b>119</b> contributions · <b>37</b> days with activity<br/><sub>Last 12 weeks · Includes private activity and repository creation<br/>Updated 01 Jan 2027, 12:52 AEDT</sub></p>
 <!-- activity-stats:end -->
 
 <!-- Social logos match the public site. Activity refreshes from the GitHub contribution calendar. It includes private activity and repository creation; it does not represent a daily commit streak. -->
